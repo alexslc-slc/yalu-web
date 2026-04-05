@@ -1,0 +1,17 @@
+# Compilados
+target/
+*.class
+*.jar
+*.war
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+
+# IDEs
+.idea/
+.vscode/
+
+# Logs
+*.log
